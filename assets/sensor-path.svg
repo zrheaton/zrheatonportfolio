@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="352" viewBox="0 0 1040 352" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Monitoring an ice bath</title><desc id="desc">Three temperature probes feed a Python service on a Raspberry Pi. The service writes to InfluxDB, which Grafana queries. A local JSON queue handles caught write errors and allows a later retry.</desc>
+<rect width="1040" height="352" rx="16" fill="#0b222e"/>
+<text x="32" y="44" font-size="19" font-weight="700" fill="#5fe5c0" letter-spacing="2">01   /   SENSOR TELEMETRY</text>
+<text x="785" y="44" font-size="18" font-weight="700" fill="#adc8cc" letter-spacing="2">SYSTEM DESIGN</text>
+<path d="M32 65H1008" fill="none" stroke="#2b4853" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M77 114V149" fill="none" stroke="#5fe5c0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="77" cy="153" r="8" fill="#5fe5c0"/>
+<path d="M108 99V149" fill="none" stroke="#5fe5c0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="108" cy="153" r="8" fill="#5fe5c0"/>
+<path d="M139 107V149" fill="none" stroke="#5fe5c0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="139" cy="153" r="8" fill="#5fe5c0"/>
+<text x="108" y="202" font-size="24" font-weight="600" fill="#f3faf8" text-anchor="middle">3 probes</text>
+<text x="108" y="229" font-size="19" font-weight="400" fill="#adc8cc" text-anchor="middle">DS18B20</text>
+<path d="M190 136h65m-9 -7 9 7-9 7" fill="none" stroke="#5fe5c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="279" y="93" width="238" height="86" rx="10" fill="#15434b"/>
+<text x="398" y="128" font-size="25" font-weight="600" fill="#f3faf8" text-anchor="middle">Raspberry Pi</text>
+<text x="398" y="158" font-size="21" font-weight="400" fill="#c4ddd8" text-anchor="middle">Python service</text>
+<path d="M540 136h67m-9 -7 9 7-9 7" fill="none" stroke="#5fe5c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M651 108v50c0 21 98 21 98 0v-50" stroke="#5fe5c0" stroke-width="3" fill="#16424b"/><ellipse cx="700" cy="108" rx="49" ry="13" stroke="#5fe5c0" stroke-width="3" fill="#16424b"/>
+<path d="M651 132c0 21 98 21 98 0" fill="none" stroke="#5fe5c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="700" y="202" font-size="24" font-weight="600" fill="#f3faf8" text-anchor="middle">InfluxDB</text>
+<path d="M796 136h55m-9 -7 9 7-9 7" fill="none" stroke="#5fe5c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="884" y="100" width="98" height="66" rx="6" fill="none" stroke="#5fe5c0" stroke-width="3"/>
+<path d="M896 144L911 137L924 144L939 123L952 136L970 116" fill="none" stroke="#5fe5c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="933" y="202" font-size="24" font-weight="600" fill="#f3faf8" text-anchor="middle">Grafana</text>
+<path d="M398 181V256m-7 -9 7 9 7 -9" fill="none" stroke="#ffbf73" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="416" y="227" font-size="19" font-weight="400" fill="#ffbf73">Caught write error</text>
+<rect x="277" y="267" width="242" height="58" rx="8" fill="#423932"/>
+<text x="398" y="304" font-size="22" font-weight="600" fill="#ffbf73" text-anchor="middle">Local JSON queue</text>
+<path d="M519 296H700V222m-7 9 7-9 7 9" fill="none" stroke="#ffbf73" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+<text x="725" y="276" font-size="21" font-weight="400" fill="#ffbf73">Retry after a</text>
+<text x="725" y="303" font-size="21" font-weight="400" fill="#ffbf73">later write</text>
+</svg>
