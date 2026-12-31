@@ -1,0 +1,26 @@
+name: Preserve verified resume
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-resume.yml']
+permissions:
+  contents: write
+jobs:
+  copy:
+    if: github.repository == 'zrheaton/engineering-portfolio'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy the original PDF and verify its Git object ID
+        run: |
+          set -eu
+          pdf=ZackHeaton_Resume_Updated_30December2026.pdf
+          test ! -e "$pdf"
+          curl -fsSL "https://raw.githubusercontent.com/zrheaton/zrheatonportfolio/3e5bcdd64a026f4470846a06f18686220a613012/$pdf" -o "$pdf"
+          test "$(git hash-object "$pdf")" = abf8390e0bfbd9d4a2d107a793cddfc9c9036a27
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$pdf"
+          git commit -m "Restore original December 30 resume without modification"
+          git push origin HEAD:main
