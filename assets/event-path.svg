@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="362" viewBox="0 0 1040 362" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Where the alert went missing</title><desc id="desc">Synthetic comparison. Both events arrive. The parser recognizes result but misses outcome. The detection relies on the normalized result field.</desc>
+<rect width="1040" height="362" rx="16" fill="#0b222e"/>
+<text x="32" y="44" font-size="19" font-weight="700" fill="#5fe5c0" letter-spacing="2">02   /   EVENT PARSING</text>
+<text x="782" y="44" font-size="18" font-weight="700" fill="#adc8cc" letter-spacing="2">SYNTHETIC DATA</text>
+<path d="M32 65H1008" fill="none" stroke="#2b4853" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="36" y="109" font-size="23" font-weight="700" fill="#f3faf8">Raw event</text>
+<text x="420" y="109" font-size="23" font-weight="700" fill="#f3faf8">Parsed result</text>
+<text x="800" y="109" font-size="23" font-weight="700" fill="#f3faf8">Alert rule</text>
+<rect x="32" y="131" width="294" height="62" rx="8" fill="#163643"/>
+<text x="48" y="171" font-size="24" font-weight="400" fill="#f3faf8" font-family="Consolas, monospace">result=denied</text>
+<path d="M345 163h50m-9 -7 9 7-9 7" fill="none" stroke="#5fe5c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="418" y="131" width="274" height="62" rx="8" fill="#15434b"/>
+<text x="442" y="171" font-size="24" font-weight="600" fill="#5fe5c0">denied</text>
+<path d="M717 163h50m-9 -7 9 7-9 7" fill="none" stroke="#5fe5c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M804 163l7 8 14-18" fill="none" stroke="#5fe5c0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="844" y="171" font-size="24" font-weight="700" fill="#5fe5c0">Matches</text>
+<rect x="32" y="218" width="294" height="62" rx="8" fill="#163643"/>
+<text x="48" y="258" font-size="24" font-weight="400" fill="#f3faf8" font-family="Consolas, monospace">outcome=denied</text>
+<path d="M345 250h50m-9 -7 9 7-9 7" fill="none" stroke="#ffbf73" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="418" y="218" width="274" height="62" rx="8" fill="#423932"/>
+<text x="442" y="258" font-size="24" font-weight="600" fill="#ffbf73">Missing</text>
+<path d="M717 250h50m-9 -7 9 7-9 7" fill="none" stroke="#ffbf73" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M806 242l17 17m-17 0 17-17" fill="none" stroke="#ffbf73" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="844" y="258" font-size="24" font-weight="700" fill="#ffbf73">No match</text>
+<path d="M32 308H1008" fill="none" stroke="#2b4853" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="34" y="342" font-size="22" font-weight="400" fill="#c4ddd8">Both events arrive. Only one populates the field the rule checks.</text>
+</svg>
