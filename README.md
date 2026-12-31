@@ -1,49 +1,59 @@
-# Zack Heaton, CISSP
+![Zack Heaton, CISSP · Incident response and operational reliability · Denver, Colorado](./assets/zack-heaton.svg)
 
-**Enterprise reliability · Incident response · Observability**
+**[Résumé (PDF)](https://github.com/zrheaton/zrheatonportfolio/blob/main/ZackHeaton_Resume_Updated_30December2026%20%281%29.pdf)** &nbsp; · &nbsp; [Read online](./Resume.md) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/zrheaton/) &nbsp; · &nbsp; [GitHub profile](https://github.com/zrheaton)
 
-[View my résumé (PDF)](https://github.com/zrheaton/zrheatonportfolio/blob/main/ZackHeaton_Resume_Updated_30December2026%20%281%29.pdf) &nbsp; · &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/zrheaton/)
+## Engineering portfolio
 
-I help enterprise teams figure out why a system is failing, what they can safely change and how to tell whether the fix worked. At Atlassian, Datadog and LogRhythm, that work has taken me from application threads and database queries to monitoring pipelines and security logs.
+At Atlassian, Datadog and LogRhythm, I’ve helped enterprise teams investigate production incidents across applications, infrastructure and security systems. These two short studies show how I decide which signal to trust and what to verify before recommending a change.
 
-## A closer look at how I work
-
-These short examples draw on my independent projects and technical writing. My résumé covers the scale and scope of my work with enterprise customers.
-
-### [How do you spot a gap in a temperature chart?](#monitoring-an-ice-bath)
-
-I wanted to track the temperature of my ice bath. The interesting part was figuring out what to do with readings when the database was unavailable.
-
-### [Why did a security event disappear from a dashboard?](#following-a-security-event)
-
-A source can keep sending logs while a detection loses visibility. The first step is finding where the event stopped looking the way the rule expected.
-
----
+| Start with a question | What you’ll see |
+| --- | --- |
+| [**01 · Can I trust a flat temperature chart?**](#monitoring-an-ice-bath) | A monitoring system I built at home and the outage test I’d use to check it. |
+| [**02 · Why did a security alert go quiet?**](#following-a-security-event) | A synthetic log example based on my experience troubleshooting SIEM pipelines. |
 
 ## Monitoring an ice bath
 
-**Raspberry Pi · Python · InfluxDB · Grafana**
+**Independent hardware project** &nbsp; · &nbsp; Raspberry Pi · Python · InfluxDB · Grafana
 
-I connected three temperature probes to a Raspberry Pi and used Python to collect readings. InfluxDB stores the time series and Grafana displays it. I configured the collector as a Linux service so it starts with the Pi.
+I wanted to know how cold the water in my ice bath was. I connected three temperature probes to a Raspberry Pi, set up a Python collector as a Linux service and graphed the readings in Grafana.
 
-The question I wanted to answer was whether a flat line meant steady water temperature or missing measurements. I wrote a local queue for readings that could not reach the database. The design keeps the original measurement time so a delayed reading can go back where it belongs on the chart.
+A flat chart left me with a question. Had the water temperature held steady, or was I looking at stale data? **I’d check when each probe last reported before trusting the line.**
 
-**The check I care about** is a controlled outage. Disconnect the database, record which samples the Pi collected, then reconnect it and compare the stored timestamps with the original samples. That comparison would reveal gaps or duplicate readings that a healthy-looking dashboard could hide.
+![Three probes feed a Python service on a Raspberry Pi. Measurements go to InfluxDB for Grafana. A caught write error sends the reading to a local JSON queue for retry.](./assets/sensor-path.svg)
+
+### What happens during a database outage?
+
+When the collector catches a write error, it saves the reading in a local queue. The queue stores the sensor ID, temperature and timestamp. After a later write, the collector attempts to replay queued readings using their saved times. That keeps a delayed sample tied to the time it was recorded.
+
+**How I’d verify recovery** &nbsp; I’d interrupt the database connection, record the samples collected on the Pi and reconnect. Then I’d compare the stored readings against that list, one probe and timestamp at a time. The dashboard can start moving again even if older readings never arrived.
+
+<details>
+<summary><strong>Technical detail · Why a write can appear successful</strong></summary>
+
+The collector relies on exceptions from the write call. If the client accepts a batch and reports a failure later, that error can arrive after the local queue logic has run. I’d test that path separately and require confirmation from the database before treating replay as complete.
+
+Lossless recovery under those conditions remains an open test.
+
+</details>
 
 ## Following a security event
 
-**SIEM · Log parsing · Regular expressions**
+**Technical walkthrough** &nbsp; · &nbsp; SIEM · Log parsing · Regular expressions
 
-At LogRhythm, I wrote technical guides on parsing timeouts, rule performance and unidentified logs. Here’s a simplified example of the investigation behind that work.
+At LogRhythm, I wrote guides on parsing timeouts, rule performance and unidentified logs. This example uses invented events to illustrate one diagnostic step without sharing customer data or internal documentation.
 
-Imagine a device changes its message format after an upgrade. The collector still receives the expected number of messages, but an alert stops firing.
+Imagine a device upgrade changes one field name. The collector still receives every event, but the rule that flags denied access stops matching.
 
-| Where I look | What I want to establish |
-| --- | --- |
-| Raw event | Did the device send the event and did it reach the collector? |
-| Parser | Does the rule still recognize the message and extract the right fields? |
-| Detection | Do those fields still satisfy the alert conditions? |
+![Before the upgrade, result equals denied and the rule matches. After the field changes to outcome, the parsed result is missing and the rule does not match.](./assets/event-path.svg)
 
-I’d compare a known good event with a new one, identify the first difference that changes the result, then replay both formats before recommending a rule change. That last check protects devices still running the older version.
+### Where the evidence changes
 
-[Back to the overview](#zack-heaton-cissp)
+| Check | Observation | Decision |
+| --- | --- | --- |
+| Raw event | Both messages record a denial. | Trace both events into the parser. |
+| Parsed fields | The parser reads `result=denied` but skips `outcome=denied`. | Investigate the field mapping. |
+| Alert rule | The rule depends on the missing `result` field. | Test the mapping before changing the rule. |
+
+**How I’d verify the fix** &nbsp; I’d replay denials from both device versions and an allowed event as a control. Both denials should match. The allowed event should stay quiet. That last check catches a fix that makes the alert fire too broadly.
+
+[Back to the portfolio](#engineering-portfolio) &nbsp; · &nbsp; [View my résumé](https://github.com/zrheaton/zrheatonportfolio/blob/main/ZackHeaton_Resume_Updated_30December2026%20%281%29.pdf) &nbsp; · &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/zrheaton/)
