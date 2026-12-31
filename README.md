@@ -2,7 +2,7 @@
 
 **Enterprise reliability · Incident response · Observability**
 
-[View my résumé (PDF)](./ZackHeaton_Resume_Updated_30December2026.pdf) &nbsp; · &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/zrheaton/)
+[View my résumé (PDF)](https://github.com/zrheaton/zrheatonportfolio/blob/main/ZackHeaton_Resume_Updated_30December2026.pdf) &nbsp; · &nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/zrheaton/)
 
 I help enterprise teams figure out why a system is failing, what they can safely change and how to tell whether the fix worked. At Atlassian, Datadog and LogRhythm, that work has taken me from application threads and database queries to monitoring pipelines and security logs.
 
