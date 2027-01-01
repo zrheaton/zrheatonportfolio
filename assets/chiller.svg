@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="565" viewBox="0 0 1080 565" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">The ice bath chiller experiment</title><desc id="desc">Conceptual temperature probe placement in the tank, filter and chiller. The implemented measurement software feeds Grafana through InfluxDB. Ambient air, water pressure, power use, OpenTelemetry and phone controls were goals.</desc>
+<rect width="1080" height="565" rx="16" fill="#111d38"/>
+<text x="32" y="44" font-size="20" font-weight="700" fill="#ff875d" letter-spacing="1.5">03   /   THE CHILLER EXPERIMENT</text>
+<text x="801" y="44" font-size="18" font-weight="700" fill="#c2d6ff" letter-spacing="2">DESIGN SKETCH</text>
+<path d="M32 65H1048" fill="none" stroke="#43577f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="100" font-size="24" font-weight="700" fill="#f3faf8">Where I wanted to measure water temperature</text>
+<rect x="48" y="166" width="257" height="96" rx="13" fill="#223c64"/>
+<path d="M49 174 Q74 165 99 174T149 174T199 174T249 174T304 174 V247 Q304 262 290 262 H64 Q49 262 49 248 Z" fill="#226680" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<path d="M46 147V247Q46 264 64 264H288Q306 264 306 247V147 M36 147H55 M297 147H316" fill="none" stroke="#c2d6ff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(139 160) scale(0.69)">
+<path d="M-51 -10 Q-29 1 -12 -5 C-23 -37 10 -51 27 -33 Q38 -22 30 -6 Q49 6 27 23 Q4 34 -28 22 Q-47 15 -51 -10Z" fill="#ffd263" stroke="#222e37" stroke-width="3" stroke-linejoin="round"/>
+<path d="M25 -18 Q46 -14 48 -19 C50 -11 37 -4 27 -9Z" fill="#f67539" stroke="#222e37" stroke-width="2" stroke-linejoin="round"/>
+<path d="M-31 1 Q-14 -5 1 1 Q6 12 -13 13 Q-25 12 -31 1Z" fill="#f6a832" stroke="none" stroke-width="0" stroke-linejoin="round"/>
+<circle cx="14" cy="-24" r="3.7" fill="#1a292f"/>
+</g>
+<path d="M80 216h38m14 14h49m29-13h19" fill="none" stroke="#55a8bd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="477" y="150" width="128" height="112" rx="20" fill="#223c64" stroke="#c2d6ff" stroke-width="4"/>
+<rect x="466" y="136" width="150" height="24" rx="6" fill="#357789"/>
+<path d="M495 177v64" fill="none" stroke="#427f92" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M508 177v64" fill="none" stroke="#427f92" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M521 177v64" fill="none" stroke="#427f92" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M534 177v64" fill="none" stroke="#427f92" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M547 177v64" fill="none" stroke="#427f92" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560 177v64" fill="none" stroke="#427f92" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M573 177v64" fill="none" stroke="#427f92" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="791" y="136" width="228" height="128" rx="13" fill="#233756" stroke="#c2d6ff" stroke-width="4"/>
+<path d="M790 163h146a12 12 0 0 1 0 24h-90a12 12 0 0 0 0 24h90a12 12 0 0 1 0 24H790" fill="none" stroke="#6ab6d6" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M974 161v74" fill="none" stroke="#547487" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M985 161v74" fill="none" stroke="#547487" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M996 161v74" fill="none" stroke="#547487" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M258 129V222" fill="none" stroke="#ffb48d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="258" cy="222" r="10" fill="#ffb48d" stroke="#111d38" stroke-width="3"/>
+<path d="M543 129V226" fill="none" stroke="#ffb48d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="543" cy="226" r="10" fill="#ffb48d" stroke="#111d38" stroke-width="3"/>
+<path d="M893 129V213" fill="none" stroke="#ffb48d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="893" cy="213" r="10" fill="#ffb48d" stroke="#111d38" stroke-width="3"/>
+<text x="176" y="300" font-size="23" font-weight="700" fill="#f3faf8" text-anchor="middle">Tank</text>
+<text x="541" y="300" font-size="23" font-weight="700" fill="#f3faf8" text-anchor="middle">Water filter</text>
+<text x="905" y="300" font-size="23" font-weight="700" fill="#f3faf8" text-anchor="middle">Chiller</text>
+<path d="M32 323H1048" fill="none" stroke="#43577f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="361" font-size="24" font-weight="700" fill="#ff875d">What I built</text>
+<rect x="32" y="381" width="209" height="58" rx="10" fill="#223c64"/>
+<text x="136.5" y="418" font-size="23" font-weight="700" fill="#f3faf8" text-anchor="middle">3 probes</text>
+<rect x="304" y="381" width="259" height="58" rx="10" fill="#223c64"/>
+<text x="433.5" y="418" font-size="23" font-weight="700" fill="#f3faf8" text-anchor="middle">Pi + Python</text>
+<rect x="627" y="381" width="178" height="58" rx="10" fill="#223c64"/>
+<text x="716.0" y="418" font-size="23" font-weight="700" fill="#f3faf8" text-anchor="middle">InfluxDB</text>
+<rect x="867" y="381" width="181" height="58" rx="10" fill="#223c64"/>
+<text x="957.5" y="418" font-size="23" font-weight="700" fill="#f3faf8" text-anchor="middle">Grafana</text>
+<path d="M253 410h35m-8 -7 8 7-8 7" fill="none" stroke="#ff875d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M576 410h35m-8 -7 8 7-8 7" fill="none" stroke="#ff875d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M819 410h35m-8 -7 8 7-8 7" fill="none" stroke="#ff875d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="33" y="485" font-size="23" font-weight="700" fill="#ffb48d">What I planned next</text>
+<text x="33" y="525" font-size="21" font-weight="400" fill="#c2d6ff">Air temperature, water pressure and power use</text>
+<path d="M543 478V532" fill="none" stroke="#40606b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="576" y="485" font-size="23" font-weight="700" fill="#ffb48d">Monitoring and control</text>
+<text x="576" y="525" font-size="21" font-weight="400" fill="#c2d6ff">OpenTelemetry for data · Phone app for controls</text>
+</svg>
