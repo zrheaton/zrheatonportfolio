@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Zack Heaton, CISSP</title><desc id="desc">When systems fail, I help teams get back to work.</desc>
+<rect width="1200" height="284" rx="16" fill="#111d38"/>
+<rect x="40" y="42" width="122" height="122" rx="21" fill="#213454"/>
+<path d="M58 79H95L58 128H95 M110 79V128M110 103H144M144 79V128" fill="none" stroke="#ff875d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="195" y="74" font-size="18" font-weight="700" fill="#c2d6ff" letter-spacing="2.4">INCIDENT RESPONSE   /   RELIABILITY</text>
+<text x="191" y="153" font-size="72" font-weight="700" fill="#fff" letter-spacing="-2.4">Zack Heaton</text>
+<text x="643" y="150" font-size="30" font-weight="700" fill="#ff875d" letter-spacing="1">CISSP</text>
+<text x="43" y="234" font-size="33" font-weight="400" fill="#fff" letter-spacing="-0.4">When systems fail, I help teams get back to work.</text>
+<path d="M838 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M878 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M918 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M958 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M998 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1038 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1078 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1118 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1158 30v223" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M818 40H1179" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M818 80H1179" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M818 120H1179" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M818 160H1179" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M818 200H1179" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M818 240H1179" fill="none" stroke="#263655" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M821 155H868L891 105L914 201L948 51L989 227L1021 119L1042 155H1154" fill="none" stroke="#ff875d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1154" cy="155" r="15" fill="#111d38" stroke="#c2d6ff" stroke-width="4"/>
+<path d="M1148 155l4 5 9 -11" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
