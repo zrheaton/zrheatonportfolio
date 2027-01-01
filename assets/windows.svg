@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="354" viewBox="0 0 1140 354" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">One destination, two different programs</title><desc id="desc">A synthetic Windows Security log comparison. The browser was permitted to connect. The backup application was blocked. Both requested the same server on TCP port 443.</desc>
+<rect width="1140" height="354" rx="16" fill="#111d38"/>
+<text x="36" y="50" font-size="21" font-weight="700" fill="#c2d6ff" letter-spacing="2">WINDOWS SECURITY</text>
+<text x="819" y="50" font-size="19" font-weight="700" fill="#c2d6ff" letter-spacing="2">SIMULATED EVENTS</text>
+<path d="M36 72H1104" fill="none" stroke="#344969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="38" y="113" font-size="23" font-weight="400" fill="#c2d6ff">Time</text>
+<text x="237" y="113" font-size="23" font-weight="400" fill="#c2d6ff">Application</text>
+<text x="613" y="113" font-size="23" font-weight="400" fill="#c2d6ff">Event ID</text>
+<text x="869" y="113" font-size="23" font-weight="400" fill="#c2d6ff">Decision</text>
+<text x="38" y="166" font-size="29" font-weight="700" fill="#fff" font-family="Consolas, monospace">09:14:06</text>
+<text x="237" y="166" font-size="29" font-weight="700" fill="#fff" font-family="Consolas, monospace">msedge.exe</text>
+<text x="613" y="166" font-size="29" font-weight="700" fill="#fff" font-family="Consolas, monospace">5156</text>
+<text x="869" y="166" font-size="28" font-weight="700" fill="#a8ccff">Permitted</text>
+<text x="38" y="235" font-size="29" font-weight="700" fill="#fff" font-family="Consolas, monospace">09:14:12</text>
+<text x="237" y="235" font-size="29" font-weight="700" fill="#fff" font-family="Consolas, monospace">backup.exe</text>
+<text x="613" y="235" font-size="29" font-weight="700" fill="#fff" font-family="Consolas, monospace">5157</text>
+<text x="869" y="235" font-size="28" font-weight="700" fill="#ff875d">Blocked</text>
+<path d="M36 267H1104" fill="none" stroke="#344969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="38" y="319" font-size="25" font-weight="700" fill="#c2d6ff">Both requests</text>
+<text x="266" y="319" font-size="25" font-weight="400" fill="#fff" font-family="Consolas, monospace">192.0.2.24</text>
+<path d="M463 310H527m-10 -9 10 9-10 9" fill="none" stroke="#ff875d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="566" y="319" font-size="25" font-weight="400" fill="#fff" font-family="Consolas, monospace">198.51.100.18</text>
+<text x="870" y="319" font-size="25" font-weight="700" fill="#c2d6ff">TCP / 443</text>
+</svg>
