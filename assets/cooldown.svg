@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="610" viewBox="0 0 1140 610" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">When did the tank reach 15 °C?</title><desc id="desc">Illustration only. InfluxDB has no readings between minute 10 at 18 °C and minute 50 at 13 °C. Two possible cooldowns reach the target at minutes 20 and 40.</desc>
+<rect width="1140" height="610" rx="16" fill="#111d38"/>
+<text x="36" y="47" font-size="20" font-weight="700" fill="#c2d6ff" letter-spacing="2">CHILLER  /  DATA RECOVERY</text>
+<text x="835" y="47" font-size="19" font-weight="700" fill="#c2d6ff" letter-spacing="2">SIMULATED DATA</text>
+<path d="M36 69H1104" fill="none" stroke="#35486a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="119" font-size="36" font-weight="700" fill="#f7faff" letter-spacing="-0.7">When did the tank reach 15 °C?</text>
+<rect x="258.0" y="154" width="624.0" height="302" rx="0" fill="#243353"/>
+<text x="57" y="185" font-size="22" font-weight="400" fill="#c2d6ff" text-anchor="middle">19°</text>
+<path d="M102.0 178H1038.0" fill="none" stroke="#35486a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="228" font-size="22" font-weight="400" fill="#c2d6ff" text-anchor="middle">18°</text>
+<path d="M102.0 221H1038.0" fill="none" stroke="#35486a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="271" font-size="22" font-weight="400" fill="#c2d6ff" text-anchor="middle">17°</text>
+<path d="M102.0 264H1038.0" fill="none" stroke="#35486a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="314" font-size="22" font-weight="400" fill="#c2d6ff" text-anchor="middle">16°</text>
+<path d="M102.0 307H1038.0" fill="none" stroke="#35486a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="357" font-size="22" font-weight="700" fill="#f7faff" text-anchor="middle">15°</text>
+<path d="M102.0 350H1038.0" fill="none" stroke="#35486a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="400" font-size="22" font-weight="400" fill="#c2d6ff" text-anchor="middle">14°</text>
+<path d="M102.0 393H1038.0" fill="none" stroke="#35486a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="443" font-size="22" font-weight="400" fill="#c2d6ff" text-anchor="middle">13°</text>
+<path d="M102.0 436H1038.0" fill="none" stroke="#35486a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="102.0" y="487" font-size="23" font-weight="400" fill="#c2d6ff" text-anchor="middle">0</text>
+<path d="M258.0 154V456" fill="none" stroke="#7e90ad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<text x="258.0" y="487" font-size="23" font-weight="400" fill="#c2d6ff" text-anchor="middle">10</text>
+<text x="414.0" y="487" font-size="23" font-weight="400" fill="#c2d6ff" text-anchor="middle">20</text>
+<text x="570.0" y="487" font-size="23" font-weight="400" fill="#c2d6ff" text-anchor="middle">30</text>
+<text x="726.0" y="487" font-size="23" font-weight="400" fill="#c2d6ff" text-anchor="middle">40</text>
+<path d="M882.0 154V456" fill="none" stroke="#7e90ad" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<text x="882.0" y="487" font-size="23" font-weight="400" fill="#c2d6ff" text-anchor="middle">50</text>
+<text x="1038.0" y="487" font-size="23" font-weight="400" fill="#c2d6ff" text-anchor="middle">60</text>
+<path d="M102.0 350H1038.0" fill="none" stroke="#f0f4ff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 8"/>
+<rect x="420.0" y="164" width="300" height="30" rx="0" fill="#243353"/>
+<text x="570.0" y="188" font-size="22" font-weight="700" fill="#c2d6ff" text-anchor="middle">Gap in stored readings</text>
+<text x="570.0" y="522" font-size="21" font-weight="400" fill="#c2d6ff" text-anchor="middle">Minutes elapsed</text>
+<path d="M258.0 221 L336.0 289.80000000000007 L414.0 350 L492.0 386.54999999999995 L570.0 405.03999999999996 L648.0 416.21999999999997 L726.0 424.39 L804.0 431.27000000000004 L882.0 436" fill="none" stroke="#ff9067" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<circle cx="414.0" cy="350" r="9" fill="#ff9067" stroke="#111d38" stroke-width="3"/>
+<path d="M258.0 221 L336.0 225.30000000000007 L414.0 233.04000000000005 L492.0 244.65000000000003 L570.0 264.0 L648.0 298.40000000000003 L726.0 350 L804.0 405.90000000000003 L882.0 436" fill="none" stroke="#86caff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 9"/>
+<circle cx="726.0" cy="350" r="9" fill="#86caff" stroke="#111d38" stroke-width="3"/>
+<path d="M102.0 178 L180.0 199.5 L258.0 221" fill="none" stroke="#f7faff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="102.0" cy="178" r="7" fill="#f7faff" stroke="#111d38" stroke-width="2"/>
+<circle cx="180.0" cy="199.5" r="7" fill="#f7faff" stroke="#111d38" stroke-width="2"/>
+<circle cx="258.0" cy="221" r="7" fill="#f7faff" stroke="#111d38" stroke-width="2"/>
+<path d="M882.0 436 L960.0 440.3 L1038.0 444.59999999999997" fill="none" stroke="#f7faff" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="882.0" cy="436" r="7" fill="#f7faff" stroke="#111d38" stroke-width="2"/>
+<circle cx="960.0" cy="440.3" r="7" fill="#f7faff" stroke="#111d38" stroke-width="2"/>
+<circle cx="1038.0" cy="444.59999999999997" r="7" fill="#f7faff" stroke="#111d38" stroke-width="2"/>
+<text x="474.0" y="330" font-size="24" font-weight="700" fill="#ff9067" text-anchor="middle">20 min</text>
+<text x="623.0" y="330" font-size="24" font-weight="700" fill="#86caff" text-anchor="middle">40 min</text>
+<text x="1049" y="356" font-size="18" font-weight="700" fill="#f7faff">Target</text>
+<path d="M36 542H1104" fill="none" stroke="#35486a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M57 576h53" fill="none" stroke="#f7faff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="83" cy="576" r="6" fill="#f7faff"/>
+<text x="123" y="584" font-size="23" font-weight="700" fill="#f7faff">Stored readings</text>
+<path d="M410 576h53" fill="none" stroke="#ff9067" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7"/>
+<text x="476" y="584" font-size="23" font-weight="700" fill="#ff9067">Faster start</text>
+<path d="M779 576h53" fill="none" stroke="#86caff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="9 7"/>
+<text x="845" y="584" font-size="23" font-weight="700" fill="#86caff">Slower start</text>
+</svg>
