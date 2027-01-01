@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="355" viewBox="0 0 1140 355" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif">
+<title id="title">Jira · The morning handoff</title><desc id="desc">Simulated search results. The new filter includes items in review and leaves completed items off the list.</desc>
+<rect width="1140" height="355" rx="16" fill="#111d38"/>
+<text x="34" y="49" font-size="21" font-weight="700" fill="#c2d6ff" letter-spacing="2">01  /  MORNING HANDOFF</text>
+<text x="817" y="49" font-size="19" font-weight="700" fill="#c2d6ff" letter-spacing="2">SIMULATED DATA</text>
+<path d="M34 71H1106" fill="none" stroke="#344969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="116" font-size="25" font-weight="700" fill="#c2d6ff">Issue</text>
+<text x="268" y="116" font-size="25" font-weight="700" fill="#c2d6ff">Status</text>
+<text x="570" y="116" font-size="25" font-weight="700" fill="#c2d6ff">Saved filter</text>
+<text x="850" y="116" font-size="25" font-weight="700" fill="#c2d6ff">Test filter</text>
+<text x="40" y="171" font-size="29" font-weight="700" fill="#ffffff" font-family="Consolas, monospace">OPS-41</text>
+<text x="268" y="171" font-size="28" font-weight="400" fill="#ffffff">Open</text>
+<path d="M570 160l8 8 15 -19" fill="none" stroke="#c2d6ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="612" y="171" font-size="27" font-weight="400" fill="#c2d6ff">Shown</text>
+<path d="M850 160l8 8 15 -19" fill="none" stroke="#c2d6ff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="171" font-size="27" font-weight="400" fill="#c2d6ff">Shown</text>
+<rect x="20" y="199" width="1100" height="62" rx="9" fill="#332b3b"/>
+<text x="40" y="242" font-size="29" font-weight="700" fill="#ff875d" font-family="Consolas, monospace">OPS-42</text>
+<text x="268" y="242" font-size="28" font-weight="400" fill="#ffffff">In Review</text>
+<path d="M570 231h22" fill="none" stroke="#ff875d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="612" y="242" font-size="27" font-weight="700" fill="#ff875d">Omitted</text>
+<path d="M850 231l8 8 15 -19" fill="none" stroke="#ff875d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="242" font-size="27" font-weight="700" fill="#ff875d">Shown</text>
+<text x="40" y="313" font-size="29" font-weight="700" fill="#ffffff" font-family="Consolas, monospace">OPS-43</text>
+<text x="268" y="313" font-size="28" font-weight="400" fill="#ffffff">Done</text>
+<path d="M570 302h22" fill="none" stroke="#afbdd8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="612" y="313" font-size="27" font-weight="400" fill="#afbdd8">Omitted</text>
+<path d="M850 302h22" fill="none" stroke="#afbdd8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="892" y="313" font-size="27" font-weight="400" fill="#afbdd8">Omitted</text>
+</svg>
